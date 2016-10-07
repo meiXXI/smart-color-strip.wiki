@@ -1,4 +1,5 @@
-Welcome to the tvi10 wiki!
+
+![](pics/stip.jpg)
 asdf
 asdfa
 sdf
