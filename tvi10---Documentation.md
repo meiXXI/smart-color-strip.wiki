@@ -1,5 +1,5 @@
 
-![](pics/stip.jpg)
+![](pics/strip.jpg)
 asdf
 asdfa
 sdf
